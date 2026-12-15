@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIND YOUR ROOTS | 世界の情熱ダンス診断</title>
+  <!-- お持ちのCSSファイル名を指定 -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- 共通ヘッダー（トップページと揃える場合） -->
+  <header class="site-header">
+    <nav class="global-nav">
+      <a href="index.html">TOP</a>
+      <a href="shindan.html">DIAGNOSIS</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shindan-section">
+      <div class="shindan-header">
+        <h1>FIND YOUR ROOTS</h1>
+        <p>5つの質問に答えて、あなたにぴったりのダンスを見つけよう</p>
+      </div>
+
+      <form id="dance-form">
+        <!-- Q1 -->
+        <div class="shindan-card">
+          <div class="shindan-question">Q1. ダンスで一番味わいたい気分はどれですか？</div>
+          <label class="shindan-option">
+            <input type="radio" name="q1" value="samba,bollywood">
+            <span>お祭り騒ぎのような明るい熱気と高揚感！</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q1" value="african,aboriginal">
+            <span>大地とつながるような野生的な解放感・自然との一体感</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q1" value="flamenco">
+            <span>喜怒哀楽を爆発させるドラマチックな格好良さ</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q1" value="tahitian">
+            <span>南国の風を感じるスポーティーで爽快なリズム</span>
+          </label>
+        </div>
+
+        <!-- Q2 -->
+        <div class="shindan-card">
+          <div class="shindan-question">Q2. 着てみたい衣装のイメージに近いのは？</div>
+          <label class="shindan-option">
+            <input type="radio" name="q2" value="samba,tahitian">
+            <span>羽根飾りや腰蓑など、華やかで開放的なリゾート・カーニバル衣装</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q2" value="bollywood">
+            <span>刺繍やミラーがキラキラ輝く極彩色の民族衣装（サリーなど）</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q2" value="flamenco">
+            <span>水玉模様やフリルたっぷりの情熱的なドレス・大きなショール</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q2" value="african,aboriginal">
+            <span>大胆な幾何学模様・動物柄の布や、自然を感じる素朴なスタイル</span>
+          </label>
+        </div>
+
+        <!-- Q3 -->
+        <div class="shindan-card">
+          <div class="shindan-question">Q3. どんな体の動かし方に惹かれますか？</div>
+          <label class="shindan-option">
+            <input type="radio" name="q3" value="samba,tahitian">
+            <span>高速ビートに合わせて腰や肩をキレよく激しく動かす</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q3" value="bollywood">
+            <span>ジャンプやターンが多く、手首や表情まで全身で表現する</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q3" value="african,aboriginal">
+            <span>重心を低くして大きく跳んだり、動物や自然の動きを表現する</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q3" value="flamenco">
+            <span>靴底で床を力強く踏み鳴らし、指先まで鋭くキレを出す</span>
+          </label>
+        </div>
+
+        <!-- Q4 -->
+        <div class="shindan-card">
+          <div class="shindan-question">Q4. 心に響く音楽・リズムのタイプは？</div>
+          <label class="shindan-option">
+            <input type="radio" name="q4" value="samba,tahitian">
+            <span>打楽器隊が叩き出す、スピード感あふれる激しいドラムビート</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q4" value="bollywood">
+            <span>映画のミュージカルのように明るくキャッチーな音楽</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q4" value="african,aboriginal">
+            <span>太鼓（ジャンベ）や管楽器（ディジュリドゥ）の腹の底に響く音色</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q4" value="flamenco">
+            <span>手拍子と哀愁・情熱が入り混じるドラマチックな旋律</span>
+          </label>
+        </div>
+
+        <!-- Q5 -->
+        <div class="shindan-card">
+          <div class="shindan-question">Q5. ダンスを始めるとしたら重視したいポイントは？</div>
+          <label class="shindan-option">
+            <input type="radio" name="q5" value="samba,flamenco">
+            <span>日本にイベントや教室が多く、仲間と本格的に盛り上がれること</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q5" value="bollywood,tahitian">
+            <span>フィットネス感覚やフラ教室併設など、初心者でも気軽に始めやすいこと</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q5" value="african,aboriginal">
+            <span>決まった型にとらわれず、自分らしくエネルギーやストーリーを表現できること</span>
+          </label>
+          <label class="shindan-option">
+            <input type="radio" name="q5" value="african,flamenco,samba">
+            <span>普段着られない衣装を身にまとい、日常と離れた体験を味わうこと</span>
+          </label>
+
+
+        </div>
+
+        <button type="submit" class="shindan-submit">診断結果を見る</button>
+      </form>
+
+      <!-- 結果表示エリア -->
+      <div id="result-area">
+        <span class="result-badge">RECOMMENDED DANCE</span>
+        <h2 class="result-name" id="res-name"></h2>
+        <div class="result-catch" id="res-catch"></div>
+        <ul class="detail-list" id="res-details"></ul>
+          <a id="res-link" href="#" class="shindan-detail-link">このダンスの詳細を見る</a>
+        <button type="button" class="shindan-retry" onclick="resetQuiz()">もう一度診断する</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; FIND YOUR ROOTS</p>
+  </footer>
+
+  <script src="const danceData.js"></script>
+</body>
+</html>
